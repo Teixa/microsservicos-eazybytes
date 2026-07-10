@@ -1,0 +1,2 @@
+cd C:\DEV\workspaces\microservices\section_11\accounts
+mvn compile jib:docker build

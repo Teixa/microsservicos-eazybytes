@@ -2,7 +2,7 @@
 setlocal
 
 REM Caminho da pasta pai
-set BASE_DIR=C:\DEV\workspaces\microservices\section_13
+set BASE_DIR=C:\DEV\workspaces\microservices\section_14
 
 echo ==========================================
 echo Iniciando build das imagens Docker
